@@ -24,7 +24,7 @@ Coachring — журнал персонального тренера: распи
 
 ## Связаться
 
-Напишите на Почта поддержки появится здесь в ближайшие дни. — ответим в течение двух рабочих дней. Если нашли ошибку, опишите шаги и модель iPhone.
+Напишите на [coachring.help@gmail.com](mailto:coachring.help@gmail.com) — ответим в течение двух рабочих дней. Если нашли ошибку, опишите шаги и модель iPhone.
 
 ---
 
@@ -36,4 +36,4 @@ Coachring is a log for personal trainers: schedule, clients with a package ring,
 - **Moving to a new phone:** Profile → Backup → Send a copy; on the new phone, Profile → Restore from backup. Your regular iCloud device backup also includes it.
 - **Backup frequency:** weekly, monthly or never (Profile). The last 5 copies are kept.
 
-Contact: Почта поддержки появится здесь в ближайшие дни. — we reply within two business days.
+Contact: [coachring.help@gmail.com](mailto:coachring.help@gmail.com) — we reply within two business days.

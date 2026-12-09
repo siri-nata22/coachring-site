@@ -37,7 +37,7 @@ Coachring — журнал персонального тренера: клиен
 ## Изменения и контакты
 
 Если политика изменится, новая версия появится на этой странице с новой датой.
-Вопросы: Почта поддержки появится здесь в ближайшие дни.
+Вопросы: [coachring.help@gmail.com](mailto:coachring.help@gmail.com)
 
 ---
 
@@ -55,4 +55,4 @@ _Effective December 12, 2026._
 - "Profile → Delete all data" erases everything; deleting the app removes all its data.
 - The app is intended for fitness professionals and is not directed at children.
 
-Questions: Почта поддержки появится здесь в ближайшие дни.
+Questions: [coachring.help@gmail.com](mailto:coachring.help@gmail.com)
