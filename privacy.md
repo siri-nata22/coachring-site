@@ -26,6 +26,10 @@ Coachring — журнал персонального тренера: клиен
 - **Микрофон и распознавание речи** — чтобы надиктовать заметку о клиенте. Если iPhone умеет распознавать речь на устройстве, звук никуда не уходит. Иначе его обрабатывает служба распознавания Apple по [политике Apple](https://www.apple.com/legal/privacy/). Звук не сохраняется, остаётся только текст.
 - Напоминания клиентам приложение не отправляет само: текст открывается в стандартном меню «Поделиться», отправляете вы.
 
+## Покупки
+
+Подписку Coachring Pro продаёт и обрабатывает Apple через App Store. Разработчик не получает ваше имя, Apple ID, карту или другие платёжные данные: приложение узнаёт от App Store только, активна ли подписка. Управлять подпиской и отменить её можно в «Настройки → [ваше имя] → Подписки».
+
 ## Удаление данных
 
 «Профиль → Удалить все данные» стирает всё в приложении. Удаление приложения стирает все его данные и копии в его папке.
@@ -52,6 +56,7 @@ _Effective December 12, 2026._
 - **Face ID** protects the log; the app only receives a yes/no result from iOS.
 - **Microphone and speech recognition** turn a dictated note into text. Recognition runs on the device when supported; otherwise Apple's speech service processes the audio under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). Audio is never stored.
 - Client reminders are never sent by the app; the text opens in the standard Share sheet.
+- **Coachring Pro** is sold and processed by Apple through the App Store. The developer never receives your name, Apple ID or payment details; the app only learns from the App Store whether your subscription is active. Manage or cancel it in Settings → [your name] → Subscriptions.
 - "Profile → Delete all data" erases everything; deleting the app removes all its data.
 - The app is intended for fitness professionals and is not directed at children.
 
